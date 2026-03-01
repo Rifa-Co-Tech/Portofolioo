@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Arifal Hidayat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body class="js-is-loading">
+
+    <header>
+        <nav>
+            <a href="beranda.html" class="logo"><img src="images/rifa.png" alt="Logo"></a>
+            <ul>
+                <li><a href="beranda.html">Beranda</a></li>
+                <li><a href="#tentang">Tentang Saya</a></li>
+                <li><a href="project.html">Project</a></li>
+                <li><a href="Login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <video autoplay loop muted playsinline class="hero-video-bg">
+                <source src="videos/background.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+
+            <div class="hero-content">
+                <h1>Selamat Datang!</h1>
+                <p class="hero-subtitle"><span id="typing-target"></span></p>
+                <a href="#proyek" class="cta-button">Lihat Proyek Saya</a>
+            </div>
+        </section>
+
+        <section id="tentang" class="content-section">
+    <div class="section-container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <div class="about-image">
+                <img src="images/Profil.jpeg" alt="Foto Profil">
+
+                <div class="about-social-links">
+                    <a href="https://wa.me/6281299507150" 
+                   target="_blank" 
+                   rel="noopener" 
+                   class="social whatsapp">
+                   <i class="fab fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://github.com/Rifa-Co-Tech" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="social github">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/rifaru_30?igsh=MWdwYm1lYjR4aWQ3" class="social instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <h3>Halo, Saya Arifal!</h3>
+                <p>
+                Saya adalah Arifal Hidayat, seorang mahasiswa Teknik Informatika semester 3 
+                yang memiliki ketertarikan besar pada dunia teknologi, khususnya pengembangan web 
+                dan digital creativity. Sejak awal memasuki dunia perkuliahan, saya menyadari 
+                bahwa teknologi bukan hanya sekadar alat, melainkan sarana untuk menciptakan solusi, 
+                membangun ide, dan menuangkan kreativitas ke dalam bentuk nyata.
+
+                Perjalanan saya dimulai dari rasa penasaran terhadap bagaimana sebuah website 
+                dapat bekerja, bagaimana desain bisa terlihat menarik, dan bagaimana kode sederhana 
+                bisa berubah menjadi aplikasi yang interaktif. Dari situlah saya mulai mempelajari 
+                HTML, CSS, dan JavaScript secara lebih mendalam.
+
+                Selain pengembangan web, saya juga memiliki minat dalam dunia translasi dan 
+                typesetting manga. Kombinasi antara kemampuan teknis dan kreativitas inilah 
+                yang membuat saya menikmati proses belajar setiap harinya.
+
+                Ke depan, saya ingin menjadi seorang web developer profesional yang mampu 
+                membangun aplikasi yang tidak hanya fungsional, tetapi juga memiliki desain 
+                yang menarik dan pengalaman pengguna yang baik.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section id="proyek" class="content-section bg-light">
+            <div class="section-container">
+                <h2 class="section-title">My Job</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <img src="images/Pw.jpg" alt="Proyek 1">
+                        <div class="project-info">
+                            <h3>Penerjemah</h3>
+<p>Mengerjakan penerjemahan teks dengan memperhatikan konteks, makna, dan nuansa bahasa agar hasil tetap akurat dan alami.</p>
+                            <a href="#" class="project-link">Detail &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="images/Ts.png" alt="Proyek 2">
+                        <div class="project-info">
+                            <h3>Manga Typesetting Tool</h3>
+                            <p>Pengembangan alat bantu typesetting berbasis web.</p>
+                            <a href="#" class="project-link">Detail &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="animated-section">
+        <svg class="ekg-line-long" viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg">
+            <path class="ekg-track" d="M0 50 L80 50 L90 35 L105 65 L120 20 L135 50 L230 50 L240 40 L250 50 L300 50 L310 60 L320 30 L330 50 L410 50 L420 65 L435 35 L450 75 L465 50 L600 50" stroke-width="3" />
+            <path class="ekg-highlight" d="M0 50 L80 50 L90 35 L105 65 L120 20 L135 50 L230 50 L240 40 L250 50 L300 50 L310 60 L320 30 L330 50 L410 50 L420 65 L435 35 L450 75 L465 50 L600 50" stroke-width="4" />
+        </svg>
+    </div>
+    
+    <footer>
+        <p>&copy; <span id="tahun"></span> Arifal Hidayat. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
